@@ -26,7 +26,7 @@
   },
   "description": "",
   "devDependencies": {
-    "glob": "7.1.6",
+    "glob": "14.0.6",
     "gulp": "4.0.2",
     "gulp-zip": "5.0.1",
     "puppeteer": "2.1.1"
